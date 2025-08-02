@@ -1,0 +1,2 @@
+# learning
+start learning python
